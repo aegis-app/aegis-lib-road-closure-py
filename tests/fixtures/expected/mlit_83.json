@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "road-closure",
+    "key": "road-closure:国土交通省:国道16号:町田市相原町７２２番地先～町田市相原町７２０番地先間",
+    "provider": "mlit",
+    "administrator": "国土交通省",
+    "roadName": "国道16号",
+    "routeCode": null,
+    "direction": null,
+    "section": "町田市相原町７２２番地先～町田市相原町７２０番地先間",
+    "sectionStart": "町田市相原町７２２番地先",
+    "sectionEnd": "町田市相原町７２０番地先間",
+    "category": "planned-work",
+    "causeText": "水道工事",
+    "status": "active",
+    "startedAt": "2026-11-16T00:00:00+09:00",
+    "liftPlannedAt": "2027-01-25T00:00:00+09:00",
+    "announcedAt": null,
+    "prefecture": "東京都",
+    "roadClass": "national",
+    "winter": false,
+    "lengthKm": 0.04,
+    "note": "2026/12/03 09:00～18:00",
+    "title": "国道16号 町田市相原町７２２番地先～町田市相原町７２０番地先間 通行止（水道工事）",
+    "time": "2026-11-16T00:00:00+09:00",
+    "sourceUrl": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pc/pcTukokiseiList_83_1.html"
+  }
+]

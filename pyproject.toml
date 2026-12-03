@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-lib-road-closure"
+version = "0.1.0"
+description = "道路通行止め (国土交通省「道路情報提供システム」+ NEXCO東日本発表 RSS) の取り込みライブラリ (Python 版、Aegis ハブ種別ライブラリ)"
+requires-python = ">=3.11"
+dependencies = ["aegis-lib-core>=0.3.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
