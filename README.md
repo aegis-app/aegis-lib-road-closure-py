@@ -28,7 +28,7 @@ NEXCO の交通情報サイトのスクレイピングも行わない。
 Node 版: 兄弟リポジトリ `aegis-lib-road-closure`
 (挙動の正はこちら。共有フィクスチャ + Node 版の出力を
 期待値とする契約テストで一致を固定している。二言語方針は
-`../SPLIT-PLAN.md` 参照)
+`https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md` 参照)
 
 設計とイベントモデル: `DESIGN.md`
 
